@@ -1,0 +1,176 @@
+:root{
+  --c1: #ECF4E8;
+  --c2: #adf790;
+  --c3: #90d9e9;
+  --c4: #46b7cb;
+
+   --icon1: #46b7cb;  
+  --icon2: #57ce28;  
+  --icon3: #257704; 
+
+  --radius: 20px;
+  --ff: "Inter", ui-sans-serif, system-ui, -apple-system;
+}
+
+
+*{ box-sizing:border-box; margin:0; padding:0; }
+
+html,body{
+  height:100%;
+  background: linear-gradient(135deg, var(--c1), var(--c2), var(--c3), var(--c4));
+  font-family: var(--ff);
+  color: #1b1b1b;
+}
+
+.icon-wrap i{
+  color: var(--icon1);
+  text-shadow: 0 0 8px rgba(144,217,233,0.5);
+}
+
+
+.page{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:20px;
+  padding:32px;
+}
+.topbar{
+  width:100%;
+  display:flex;
+  justify-content:flex-start;
+  padding-left:10px;
+  margin-bottom:20px;
+}
+.brand{
+  font-size:1.5rem;
+  font-weight:600;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  color:#1f2d2f;
+}
+
+
+.hero{
+  width:100%;
+  display:flex;
+  justify-content:center;
+  padding:20px;
+}
+
+/*  TRANSPARENT CARD */
+.glass-card{
+  width:min(1000px, 96%);
+  padding:82px 42px;
+  border-radius: var(--radius);
+
+
+  background: rgba(255,255,255,0.15);
+  border: 2px solid rgba(255,255,255,0.6);
+
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+
+  display:flex;
+  flex-direction:column;
+  align-items:center; 
+  gap:20px;
+}
+
+
+.glass-card::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius: var(--radius);
+  background: linear-gradient(180deg, rgba(255,255,255,0.1), rgba(255,255,255,0));
+  z-index:-1;
+}
+
+
+.icon-wrap{
+  font-size:3.2rem;
+  color:#3d5c67;
+}
+
+/* NAME */
+.name{
+  font-size:2.5rem;
+  font-weight:700;
+  margin:0;
+  color:#2a353d;
+}
+
+.profile-row{
+  display: flex;
+  align-items: center;   
+  gap: 18px;  
+   border:2px solid rgba(255,255,255,0.9); 
+   padding:20px;      
+     border-radius: 20px;     
+}
+
+.text-info{
+  display: flex;
+  flex-direction: column; 
+  gap: 2px;
+}
+
+
+/* SECTION */
+.section{
+  margin-top:-6px;
+  font-size:1rem;
+  color:#2b3b40c0;
+}
+
+
+.quote{
+  border: 2px solid rgba(255,255,255,0.9);
+  padding: 20px;
+  border-radius: 20px;
+  margin-top: 10px;
+  color: #2e4a52;
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.quote-icon{
+  font-size: 1.4rem;
+  color: var(--icon3);
+  margin-top: 3px;
+}
+
+
+.blockquote-author{
+  margin-top:6px;
+  font-size:0.9rem;
+  opacity:0.7;
+}
+
+
+.footer{
+  margin-top: 16px;
+  opacity: 0.7;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+
+.footer-icon{
+  font-size: 1.1rem;
+  margin-right: 6px;
+  color: var(--icon2);
+}
+
+
+
+@media(max-width:680px){
+  .name{ font-size:1.6rem; }
+  .glass-card{ padding:28px; }
+  .icon-wrap{ font-size:2.8rem; }
+}
